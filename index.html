@@ -1,0 +1,1029 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="فروشگاه اینترنتی دانیال — موبایل، تبلت، ساعت هوشمند و لوازم جانبی دیجیتال">
+<link rel="icon" href="data:,">
+<title>DANIYAL | فروشگاه دانیال</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#09090b; --panel:rgba(255,255,255,.045); --panel2:rgba(255,255,255,.08);
+  --line:rgba(255,255,255,.1); --text:#f4f4f5; --muted:#a1a1aa; --faint:#71717a;
+  --blue:#3b82f6; --cyan:#06b6d4; --grad:linear-gradient(135deg,#3b82f6,#06b6d4);
+  --green:#34d399; --red:#fb7185; --amber:#fbbf24; --radius:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,system-ui,sans-serif;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(720px 420px at 85% -5%,rgba(59,130,246,.22),transparent 65%),
+             radial-gradient(640px 420px at 5% 18%,rgba(6,182,212,.14),transparent 65%),
+             radial-gradient(700px 500px at 50% 110%,rgba(59,130,246,.1),transparent 65%)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.wrap{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:0 20px}
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:50;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  background:rgba(9,9,11,.72);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;gap:18px;padding:14px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text)}
+.logo-mark{width:44px;height:44px;border-radius:14px;background:var(--grad);display:grid;place-items:center;
+  font-weight:900;font-size:22px;color:#fff;box-shadow:0 8px 28px rgba(59,130,246,.45)}
+.logo b{font-size:22px;letter-spacing:3px;display:block;line-height:1.1}
+.logo span{font-size:11.5px;color:var(--muted)}
+nav.tabs{display:flex;gap:6px;margin-inline-start:auto;background:var(--panel);border:1px solid var(--line);
+  padding:5px;border-radius:999px}
+nav.tabs button{border:0;background:transparent;color:var(--muted);padding:9px 18px;border-radius:999px;
+  font-weight:700;font-size:14.5px;min-height:40px;transition:.2s;position:relative}
+nav.tabs button.active{background:var(--grad);color:#fff;box-shadow:0 6px 20px rgba(59,130,246,.4)}
+.count-badge{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 5px;border-radius:999px;
+  background:rgba(255,255,255,.18);font-size:11.5px;margin-inline-start:5px;vertical-align:2px}
+nav.tabs button:not(.active) .count-badge{background:rgba(59,130,246,.25);color:#93c5fd}
+/* ---------- hero ---------- */
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;padding:54px 0 40px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.35);
+  color:#93c5fd;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
+.hero h1{font-size:clamp(34px,5.4vw,58px);line-height:1.25;margin:18px 0 14px;font-weight:900}
+.hero h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);font-size:17px;line-height:2;margin:0 0 26px;max-width:560px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{border:0;border-radius:999px;padding:13px 28px;font-weight:800;font-size:15px;min-height:48px;transition:.2s;
+  display:inline-flex;align-items:center;gap:8px;justify-content:center}
+.btn-primary{background:var(--grad);color:#fff;box-shadow:0 10px 30px rgba(59,130,246,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(59,130,246,.5)}
+.btn-ghost{background:var(--panel);border:1px solid var(--line);color:var(--text)}
+.btn-ghost:hover{background:var(--panel2)}
+.hero-stats{display:flex;gap:34px;margin-top:36px;flex-wrap:wrap}
+.hero-stats b{font-size:24px;display:block}
+.hero-stats span{color:var(--faint);font-size:13px}
+.hero-visual{position:relative;display:grid;place-items:center;min-height:420px}
+.hero-phone{width:min(250px,62vw);aspect-ratio:9/19;border-radius:42px;padding:12px;position:relative;
+  background:linear-gradient(160deg,#27272a,#101012);border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 40px 90px rgba(0,0,0,.7),0 0 80px rgba(59,130,246,.25);transform:rotate(-5deg)}
+.hero-screen{height:100%;border-radius:32px;overflow:hidden;position:relative;
+  background:linear-gradient(165deg,#1d4ed8,#0ea5e9 55%,#06b6d4)}
+.hero-screen::after{content:"";position:absolute;inset:0;
+  background:radial-gradient(240px 240px at 80% 12%,rgba(255,255,255,.5),transparent 60%),
+             radial-gradient(300px 300px at 10% 90%,rgba(2,6,23,.55),transparent 65%)}
+.hero-notch{position:absolute;top:22px;left:50%;transform:translateX(-50%);width:84px;height:22px;
+  background:#09090b;border-radius:999px;z-index:2}
+.hero-screen-text{position:absolute;inset:auto 0 34px;text-align:center;z-index:2;color:#fff}
+.hero-screen-text b{letter-spacing:4px;font-size:19px;display:block}
+.hero-screen-text span{font-size:12.5px;opacity:.9}
+.float-chip{position:absolute;background:rgba(24,24,27,.78);border:1px solid var(--line);border-radius:16px;
+  padding:10px 16px;backdrop-filter:blur(12px);font-size:13px;box-shadow:0 16px 40px rgba(0,0,0,.5);z-index:3}
+.float-chip b{display:block;font-size:15px}
+.float-chip span{color:var(--muted);font-size:12px}
+.fc1{top:36px;inset-inline-start:2%}
+.fc2{bottom:52px;inset-inline-end:0}
+.fc3{top:46%;inset-inline-end:-2%}
+/* ---------- sections ---------- */
+section{padding:26px 0}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.sec-head h2{font-size:clamp(24px,3.4vw,34px);margin:0;font-weight:900}
+.sec-head p{color:var(--muted);margin:6px 0 0}
+.glass{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);backdrop-filter:blur(14px)}
+/* toolbar */
+.toolbar{padding:16px;display:grid;gap:14px;margin-bottom:22px}
+.toolbar-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.search{flex:1;min-width:220px;position:relative}
+.search svg{position:absolute;inset-inline-start:16px;top:50%;transform:translateY(-50%);opacity:.55}
+.search input{width:100%;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:999px;
+  padding:13px 48px 13px 18px;min-height:48px}
+.search input::placeholder{color:var(--faint)}
+select.sel,input.inp,textarea.inp{background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:14px;
+  padding:11px 14px;min-height:46px}
+select.sel{border-radius:999px;padding-inline:18px}
+select.sel option{background:#18181b}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--muted);
+  border-radius:999px;padding:9px 18px;font-weight:700;font-size:14px;min-height:40px;transition:.2s}
+.chips button.active{background:var(--grad);color:#fff;border-color:transparent}
+.result-note{color:var(--faint);font-size:13.5px}
+/* product grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:18px}
+.card{padding:18px;display:flex;flex-direction:column;gap:10px;transition:.25s;position:relative}
+.card:hover{transform:translateY(-4px);border-color:rgba(96,165,250,.45);box-shadow:0 22px 50px rgba(0,0,0,.45)}
+.card-visual{border-radius:16px;height:196px;display:grid;place-items:center;position:relative;overflow:hidden;
+  background:radial-gradient(220px 160px at 50% 0%,rgba(255,255,255,.14),transparent),rgba(0,0,0,.32)}
+.badge{position:absolute;top:12px;inset-inline-start:12px;background:var(--grad);color:#fff;font-size:12px;
+  font-weight:800;border-radius:999px;padding:4px 12px;z-index:2}
+.off-badge{position:absolute;top:12px;inset-inline-end:12px;background:rgba(251,113,133,.16);color:var(--red);
+  border:1px solid rgba(251,113,133,.4);font-size:12px;font-weight:800;border-radius:999px;padding:4px 10px;z-index:2}
+.card h3{margin:2px 0 0;font-size:17px;line-height:1.7}
+.card .en{color:var(--faint);font-size:12.5px;direction:ltr;text-align:right}
+.meta-row{display:flex;align-items:center;gap:14px;color:var(--muted);font-size:13px;flex-wrap:wrap}
+.meta-row .rate{color:var(--amber);font-weight:800}
+.stock-ok{color:var(--green)} .stock-low{color:var(--amber)} .stock-out{color:var(--red)}
+.opt-label{font-size:12.5px;color:var(--faint);margin-bottom:6px}
+.dots{display:flex;gap:8px}
+.dot{width:26px;height:26px;border-radius:50%;border:2px solid rgba(255,255,255,.25);padding:0;transition:.15s}
+.dot.active{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(6,182,212,.3);transform:scale(1.12)}
+.storage-row{display:flex;gap:7px;flex-wrap:wrap}
+.storage-row button{border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--muted);
+  border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700;min-height:36px}
+.storage-row button.active{background:rgba(59,130,246,.18);color:#93c5fd;border-color:rgba(59,130,246,.55)}
+.price-row{margin-top:auto;padding-top:8px;border-top:1px dashed var(--line)}
+.old-price{color:var(--faint);text-decoration:line-through;font-size:13.5px;min-height:20px}
+.price{font-size:20px;font-weight:900}
+.price small{font-size:13px;color:var(--muted);font-weight:500}
+.card-actions{display:flex;gap:8px}
+.card-actions .btn{flex:1;padding:11px 10px;font-size:14px;min-height:46px}
+.icon-btn{width:46px;min-height:46px;border-radius:999px;border:1px solid var(--line);
+  background:rgba(255,255,255,.03);display:grid;place-items:center;color:var(--muted);transition:.2s;flex:none}
+.icon-btn:hover{color:var(--text);border-color:rgba(96,165,250,.5)}
+.icon-btn.on{color:var(--red);border-color:rgba(251,113,133,.55);background:rgba(251,113,133,.1)}
+.icon-btn.cmp-on{color:#93c5fd;border-color:rgba(59,130,246,.6);background:rgba(59,130,246,.14)}
+.empty{padding:56px 24px;text-align:center;color:var(--muted)}
+.empty b{color:var(--text);font-size:19px;display:block;margin-bottom:8px}
+/* perks */
+.perks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.perk{padding:24px}
+.perk .ic{width:50px;height:50px;border-radius:16px;background:rgba(59,130,246,.14);border:1px solid rgba(59,130,246,.35);
+  display:grid;place-items:center;color:#93c5fd;margin-bottom:14px}
+.perk b{font-size:16.5px;display:block;margin-bottom:6px}
+.perk p{color:var(--muted);margin:0;line-height:1.9;font-size:14px}
+/* compare bar */
+.compare-bar{position:fixed;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  left:50%;transform:translate(-50%,140%);z-index:60;transition:.35s;display:flex;align-items:center;gap:14px;
+  background:rgba(24,24,27,.92);border:1px solid rgba(96,165,250,.45);border-radius:999px;padding:10px 12px 10px 22px;
+  box-shadow:0 24px 60px rgba(0,0,0,.6);backdrop-filter:blur(16px);max-width:calc(100vw - 24px)}
+.compare-bar.show{transform:translate(-50%,0)}
+.compare-bar .btn{padding:10px 22px;min-height:44px}
+/* cart */
+.cart-layout{display:grid;grid-template-columns:1.5fr .9fr;gap:20px;align-items:start}
+.cart-item{display:grid;grid-template-columns:86px 1fr auto;gap:16px;padding:16px;align-items:center;margin-bottom:14px}
+.cart-thumb{height:86px;border-radius:14px;display:grid;place-items:center;background:rgba(0,0,0,.32)}
+.cart-item h3{margin:0 0 4px;font-size:16px}
+.cart-item .sub{color:var(--muted);font-size:13px}
+.qty{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);border-radius:999px;padding:3px;margin-top:10px}
+.qty button{width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.06);font-size:17px;font-weight:800}
+.qty b{min-width:30px;text-align:center}
+.line-price{font-weight:900;font-size:17px;text-align:left}
+.remove-btn{background:none;border:0;color:var(--red);font-size:13px;font-weight:700;padding:8px 4px;min-height:36px}
+.summary{padding:24px;position:sticky;top:96px}
+.summary h3{margin:0 0 18px;font-size:19px}
+.sum-row{display:flex;justify-content:space-between;padding:9px 0;color:var(--muted);font-size:15px}
+.sum-row.total{border-top:1px dashed var(--line);margin-top:8px;padding-top:16px;color:var(--text);
+  font-weight:900;font-size:18px}
+.sum-row .free{color:var(--green);font-weight:800}
+.sum-row .disc{color:var(--green);font-weight:800}
+.coupon{display:flex;gap:8px;margin:14px 0}
+.coupon input{flex:1;min-width:0;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:999px;
+  padding:11px 18px;min-height:46px;text-transform:uppercase}
+.coupon .btn{padding:11px 20px;min-height:46px}
+.hint{font-size:12.5px;color:var(--faint);line-height:1.9}
+.checkout-form{display:grid;gap:12px;margin-top:18px}
+.checkout-form label{font-size:13.5px;color:var(--muted);display:grid;gap:7px;font-weight:700}
+.checkout-form .inp{width:100%}
+.demo-note{display:flex;gap:10px;background:rgba(251,191,36,.08);border:1px solid rgba(251,191,36,.35);
+  color:#fcd34d;border-radius:16px;padding:13px 16px;font-size:13.5px;line-height:1.9;margin-top:16px}
+.success{padding:44px 28px;text-align:center}
+.success .tick{width:78px;height:78px;margin:0 auto 18px;border-radius:50%;background:rgba(52,211,153,.14);
+  border:1px solid rgba(52,211,153,.5);display:grid;place-items:center;color:var(--green)}
+.success h3{font-size:24px;margin:0 0 10px}
+.order-code{font-size:22px;font-weight:900;letter-spacing:2px;background:rgba(59,130,246,.12);
+  border:1px dashed rgba(96,165,250,.55);border-radius:14px;padding:12px 20px;display:inline-block;margin:12px 0;direction:ltr}
+/* admin */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-bottom:20px}
+.kpi{padding:22px}
+.kpi span{color:var(--muted);font-size:13.5px;display:block;margin-bottom:8px}
+.kpi b{font-size:27px;font-weight:900}
+.kpi small{color:var(--faint);display:block;margin-top:6px;font-size:12.5px}
+.kpi .up{color:var(--green);font-weight:800}
+.admin-grid{display:grid;grid-template-columns:1.35fr .9fr;gap:20px;align-items:start;margin-bottom:20px}
+.panel{padding:24px}
+.panel h3{margin:0;font-size:18.5px}
+.panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.seg{display:flex;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:999px;padding:4px}
+.seg button{border:0;background:transparent;color:var(--muted);border-radius:999px;padding:8px 18px;
+  font-weight:700;font-size:13.5px;min-height:38px}
+.seg button.active{background:var(--grad);color:#fff}
+.chart{width:100%;height:auto;display:block}
+.chart text{fill:var(--faint);font-size:12px;font-family:Vazirmatn,Tahoma,sans-serif}
+.top-list{display:grid;gap:14px}
+.top-row{display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:center}
+.top-row b{font-size:14.5px}
+.top-row span{color:var(--muted);font-size:13px}
+.bar-track{grid-column:1/-1;height:8px;border-radius:99px;background:rgba(255,255,255,.07);overflow:hidden}
+.bar-fill{height:100%;border-radius:99px;background:var(--grad)}
+.rows{display:grid;gap:10px}
+.trow{display:grid;gap:12px;align-items:center;background:rgba(0,0,0,.25);border:1px solid var(--line);
+  border-radius:16px;padding:14px 16px}
+.trow.prod{grid-template-columns:52px 1.6fr 1fr .8fr auto}
+.trow.ord{grid-template-columns:1.1fr 1.3fr 1fr auto}
+.trow .thumb{height:52px;border-radius:12px;display:grid;place-items:center;background:rgba(0,0,0,.35)}
+.trow b{font-size:14.5px;display:block}
+.trow small{color:var(--faint);font-size:12.5px}
+.trow .num{font-weight:800;font-size:14.5px}
+.status{border-radius:999px;padding:5px 14px;font-size:12.5px;font-weight:800;border:1px solid}
+.st-pending{color:var(--amber);border-color:rgba(251,191,36,.45);background:rgba(251,191,36,.08)}
+.st-paid{color:#93c5fd;border-color:rgba(59,130,246,.5);background:rgba(59,130,246,.1)}
+.st-shipped{color:#67e8f9;border-color:rgba(6,182,212,.5);background:rgba(6,182,212,.1)}
+.st-done{color:var(--green);border-color:rgba(52,211,153,.5);background:rgba(52,211,153,.1)}
+.st-cancel{color:var(--red);border-color:rgba(251,113,133,.5);background:rgba(251,113,133,.1)}
+select.status-sel{background:#18181b;border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;font-size:13px}
+.row-actions{display:flex;gap:8px}
+.mini-btn{border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:999px;padding:8px 16px;
+  font-size:13px;font-weight:700;min-height:38px}
+.mini-btn.danger{color:var(--red);border-color:rgba(251,113,133,.4)}
+.mini-btn.confirm{background:var(--red);color:#fff;border-color:transparent}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-grid label{font-size:13px;color:var(--muted);display:grid;gap:7px;font-weight:700}
+.form-grid .full{grid-column:1/-1}
+.form-grid .inp,.form-grid select{width:100%}
+/* modal */
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.72);backdrop-filter:blur(6px);z-index:80;
+  display:none;place-items:center;padding:18px}
+.overlay.open{display:grid}
+.modal{background:#121214;border:1px solid var(--line);border-radius:26px;max-width:860px;width:100%;
+  max-height:calc(100dvh - 40px);overflow:auto;padding:28px;position:relative;
+  box-shadow:0 40px 100px rgba(0,0,0,.7)}
+.modal .close{position:absolute;top:16px;inset-inline-end:16px;width:42px;height:42px;border-radius:50%;
+  border:1px solid var(--line);background:rgba(255,255,255,.05);font-size:18px;z-index:2}
+.detail-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px}
+.detail-visual{border-radius:20px;min-height:340px;display:grid;place-items:center;
+  background:radial-gradient(300px 220px at 50% 0%,rgba(255,255,255,.14),transparent),rgba(0,0,0,.35)}
+.spec-list{display:grid;gap:0;margin:16px 0}
+.spec-list div{display:flex;justify-content:space-between;gap:16px;padding:10px 2px;border-bottom:1px dashed var(--line);font-size:14px}
+.spec-list span{color:var(--faint)}
+.cmp-grid{display:grid;gap:14px}
+.cmp-col{background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:18px;padding:18px;text-align:center}
+.cmp-col .visual{height:150px;display:grid;place-items:center;border-radius:14px;background:rgba(0,0,0,.3);margin-bottom:14px}
+.cmp-col table{width:100%;border-collapse:collapse;font-size:13.5px}
+.cmp-col td{padding:8px 4px;border-bottom:1px dashed var(--line);text-align:right}
+.cmp-col td:first-child{color:var(--faint)}
+.cmp-col td:last-child{font-weight:700;text-align:left}
+/* toast */
+.toast{position:fixed;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  inset-inline-start:50%;transform:translate(50%,160%);z-index:100;background:#18181b;
+  border:1px solid rgba(96,165,250,.5);border-radius:999px;padding:13px 26px;font-weight:700;font-size:14.5px;
+  box-shadow:0 24px 60px rgba(0,0,0,.6);transition:.35s;max-width:calc(100vw - 32px);text-align:center}
+.toast.show{transform:translate(50%,0)}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:40px 0 34px;color:var(--muted)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer b{color:var(--text)}
+footer p{line-height:2;font-size:14px}
+footer ul{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:10px;font-size:14px}
+footer button{background:none;border:0;color:var(--muted);padding:4px 0;text-align:right;font-size:14px;min-height:32px}
+footer button:hover{color:#93c5fd}
+.copyright{border-top:1px solid var(--line);margin-top:30px;padding-top:20px;font-size:13px;color:var(--faint);
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.view{display:none}.view.active{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;padding-top:36px}
+  .hero-visual{min-height:380px}
+  .cart-layout,.admin-grid,.detail-grid{grid-template-columns:1fr}
+  .summary{position:static}
+  .foot-grid{grid-template-columns:1fr}
+  .trow.prod{grid-template-columns:52px 1fr auto}
+  .trow.prod .hide-m{display:none}
+  .trow.ord{grid-template-columns:1fr auto}
+  .trow.ord .hide-m{display:none}
+}
+@media(max-width:560px){
+  .wrap{padding:0 14px}
+  nav.tabs{margin-inline-start:0;width:100%;justify-content:space-between}
+  nav.tabs button{flex:1;padding:9px 6px;font-size:13.5px}
+  .grid{grid-template-columns:1fr}
+  .cart-item{grid-template-columns:70px 1fr}
+  .line-price{grid-column:2;text-align:right}
+  .form-grid{grid-template-columns:1fr}
+  .fc3{display:none}
+  .modal{padding:20px}
+  .hero-stats{gap:22px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="#" id="logoBtn" aria-label="فروشگاه دانیال">
+      <span class="logo-mark">D</span>
+      <span><b>DANIYAL</b><span>تجربه‌ای فراتر از تکنولوژی</span></span>
+    </a>
+    <nav class="tabs" aria-label="بخش‌های سایت">
+      <button data-view="store" class="active">فروشگاه</button>
+      <button data-view="cart">سبد خرید<span class="count-badge" id="cartCount">۰</span></button>
+      <button data-view="admin">پنل مدیریت</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ================= STORE ================= -->
+<div class="view active" id="view-store">
+  <div class="hero">
+    <div>
+      <span class="chip"><i></i> فروشگاه تخصصی موبایل و محصولات دیجیتال</span>
+      <h1>پرچم‌دار بعدی‌ات<br>اینجاست، در <span class="grad">DANIYAL</span></h1>
+      <p>جدیدترین گوشی‌ها، تبلت‌ها، ساعت‌های هوشمند و لوازم جانبی از برندهای معتبر جهان؛ با ضمانت اصالت کالا، ارسال سریع و پشتیبانی واقعی.</p>
+      <div class="hero-cta">
+        <button class="btn btn-primary" id="heroShopBtn">مشاهده محصولات</button>
+        <button class="btn btn-ghost" id="heroAdminBtn">مشاهده پنل مدیریت</button>
+      </div>
+      <div class="hero-stats">
+        <div><b id="statProducts">۲۶+</b><span>محصول منتخب</span></div>
+        <div><b>۴.۹ از ۵</b><span>رضایت مشتریان</span></div>
+        <div><b>۲۴ ساعته</b><span>ارسال در تهران</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hero-phone"><div class="hero-notch"></div>
+        <div class="hero-screen"><div class="hero-screen-text"><b>DANIYAL</b><span>تجربه‌ای فراتر از تکنولوژی</span></div></div>
+      </div>
+      <div class="float-chip fc1"><b>iPhone 17 Pro Max</b><span>جدیدترین پرچم‌دار اپل</span></div>
+      <div class="float-chip fc2"><b>Galaxy S26 Ultra</b><span>قلم S Pen و دوربین ۲۰۰ مگاپیکسلی</span></div>
+      <div class="float-chip fc3"><b>۱۰٪ تخفیف</b><span>با کد DANIYAL10</span></div>
+    </div>
+  </div>
+
+  <section id="shopSection">
+    <div class="sec-head">
+      <div><h2>محصولات فروشگاه</h2><p>جست‌وجو کن، فیلتر بزن، مقایسه کن و به سبد اضافه کن.</p></div>
+      <span class="result-note" id="resultNote"></span>
+    </div>
+
+    <div class="toolbar glass">
+      <div class="toolbar-row">
+        <div class="search">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="searchInput" type="search" placeholder="جست‌وجوی محصول، برند یا مدل…" aria-label="جست‌وجوی محصول">
+        </div>
+        <select class="sel" id="catSelect" aria-label="دسته‌بندی">
+          <option value="all">همه دسته‌ها</option>
+          <option value="phone">گوشی موبایل</option>
+          <option value="tablet">تبلت</option>
+          <option value="watch">ساعت هوشمند</option>
+          <option value="audio">هدفون و صدا</option>
+          <option value="acc">لوازم جانبی</option>
+        </select>
+        <select class="sel" id="sortSelect" aria-label="مرتب‌سازی">
+          <option value="popular">محبوب‌ترین</option>
+          <option value="newest">جدیدترین</option>
+          <option value="price-asc">ارزان‌ترین</option>
+          <option value="price-desc">گران‌ترین</option>
+        </select>
+        <button class="btn btn-ghost" id="favToggle" style="padding:11px 20px;min-height:48px">♥ علاقه‌مندی‌ها</button>
+      </div>
+      <div class="chips" id="brandChips"></div>
+    </div>
+
+    <div class="grid" id="productGrid"></div>
+    <div class="empty glass" id="emptyState" hidden>
+      <b>محصولی پیدا نشد</b>
+      عبارت جست‌وجو یا فیلترها را تغییر بده.
+      <div style="margin-top:16px"><button class="btn btn-primary" id="resetFilters">حذف همه فیلترها</button></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><div><h2>چرا DANIYAL؟</h2><p>خریدی مطمئن، از انتخاب تا تحویل.</p></div></div>
+    <div class="perks">
+      <div class="perk glass"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></div><b>ضمانت اصالت کالا</b><p>همه محصولات با گارانتی معتبر و مهلت تست هفت‌روزه عرضه می‌شوند.</p></div>
+      <div class="perk glass"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></div><b>ارسال سریع و امن</b><p>ارسال ۲۴ ساعته در تهران و بسته‌بندی ایمن برای سراسر کشور.</p></div>
+      <div class="perk glass"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13a8 8 0 0 1 16 0"/><rect x="2.5" y="13" width="4.5" height="7" rx="2"/><rect x="17" y="13" width="4.5" height="7" rx="2"/><path d="M19.5 20a3 3 0 0 1-3 2h-3"/></svg></div><b>پشتیبانی واقعی</b><p>مشاوره خرید و پیگیری سفارش، هفت روز هفته پاسخ‌گو هستیم.</p></div>
+      <div class="perk glass"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></div><b>هفت روز مهلت بازگشت</b><p>اگر انتخابت درست نبود، بدون قید و شرط برگردان.</p></div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= CART ================= -->
+<div class="view" id="view-cart">
+  <section>
+    <div class="sec-head"><div><h2>سبد خرید</h2><p>سفارشت را بررسی کن و تسویه را کامل کن.</p></div></div>
+    <div id="cartContent"></div>
+  </section>
+</div>
+
+<!-- ================= ADMIN ================= -->
+<div class="view" id="view-admin">
+  <section>
+    <div class="sec-head">
+      <div><h2>پنل مدیریت DANIYAL</h2><p>نمای کلی فروش، محصولات و سفارش‌ها — داده‌ها نمایشی‌اند و تغییرات فقط در همین صفحه اعمال می‌شود.</p></div>
+      <span class="chip"><i></i> مدیر فروشگاه</span>
+    </div>
+
+    <div class="kpis" id="kpiRow"></div>
+
+    <div class="admin-grid">
+      <div class="panel glass">
+        <div class="panel-head">
+          <h3>نمودار فروش</h3>
+          <div class="seg" id="chartSeg">
+            <button data-range="week" class="active">هفتگی</button>
+            <button data-range="month">ماهانه</button>
+          </div>
+        </div>
+        <div id="chartBox"></div>
+      </div>
+      <div class="panel glass">
+        <div class="panel-head"><h3>پرفروش‌ترین محصولات</h3></div>
+        <div class="top-list" id="topList"></div>
+      </div>
+    </div>
+
+    <div class="admin-grid">
+      <div class="panel glass">
+        <div class="panel-head"><h3>مدیریت محصولات</h3><span class="result-note" id="adminProdNote"></span></div>
+        <div class="rows" id="adminProducts"></div>
+      </div>
+      <div class="panel glass">
+        <div class="panel-head"><h3 id="formTitle">افزودن محصول جدید</h3></div>
+        <form class="form-grid" id="productForm">
+          <label class="full">نام محصول<input class="inp" id="fName" required placeholder="مثلاً آیفون ۱۷ پرو"></label>
+          <label>برند
+            <select class="inp" id="fBrand">
+              <option>Apple</option><option>Samsung</option><option>Xiaomi</option>
+              <option>Google</option><option>Anker</option><option>Sony</option>
+            </select>
+          </label>
+          <label>دسته‌بندی
+            <select class="inp" id="fCat">
+              <option value="phone">گوشی موبایل</option><option value="tablet">تبلت</option>
+              <option value="watch">ساعت هوشمند</option><option value="audio">هدفون و صدا</option>
+              <option value="acc">لوازم جانبی</option>
+            </select>
+          </label>
+          <label>قیمت (تومان)<input class="inp" id="fPrice" type="number" min="1000" step="1000" required placeholder="50000000"></label>
+          <label>موجودی<input class="inp" id="fStock" type="number" min="0" step="1" required placeholder="10"></label>
+          <label class="full">توضیح کوتاه<input class="inp" id="fDesc" placeholder="توضیح یک‌خطی محصول"></label>
+          <div class="full" style="display:flex;gap:10px;flex-wrap:wrap">
+            <button type="submit" class="btn btn-primary" id="formSubmit" style="flex:1">افزودن محصول</button>
+            <button type="button" class="btn btn-ghost" id="formCancel" hidden>انصراف</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="panel glass">
+      <div class="panel-head"><h3>سفارش‌های اخیر</h3><span class="result-note">وضعیت هر سفارش را می‌توانی تغییر دهی.</span></div>
+      <div class="rows" id="adminOrders"></div>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <b style="font-size:19px;letter-spacing:2px">DANIYAL</b>
+        <p>فروشگاه تخصصی موبایل، تبلت، ساعت هوشمند و لوازم جانبی دیجیتال. تجربه‌ای فراتر از تکنولوژی، با ضمانت اصالت و پشتیبانی واقعی.</p>
+      </div>
+      <div>
+        <b>دسترسی سریع</b>
+        <ul>
+          <li><button data-goto="store">فروشگاه محصولات</button></li>
+          <li><button data-goto="cart">سبد خرید</button></li>
+          <li><button data-goto="admin">پنل مدیریت</button></li>
+        </ul>
+      </div>
+      <div>
+        <b>خدمات مشتریان</b>
+        <ul>
+          <li>پیگیری سفارش با کد DNY</li>
+          <li>هفت روز مهلت بازگشت کالا</li>
+          <li>پشتیبانی هفت روز هفته</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© DANIYAL — تمامی حقوق محفوظ است.</span>
+      <span>نسخه نمایشی نمونه‌کار؛ قیمت‌ها و موجودی واقعی نیستند و پرداخت آزمایشی است.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="compare-bar" id="compareBar">
+  <span id="compareText"></span>
+  <button class="btn btn-ghost" id="compareClear" style="padding:10px 18px;min-height:44px">پاک کردن</button>
+  <button class="btn btn-primary" id="compareOpen">مقایسه کن</button>
+</div>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true">
+  <div class="modal" id="modalBox"></div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+"use strict";
+/* ============ data (demo catalog) ============ */
+var CATS={phone:"گوشی موبایل",tablet:"تبلت",watch:"ساعت هوشمند",audio:"هدفون و صدا",acc:"لوازم جانبی"};
+var BRAND_FA={Apple:"اپل",Samsung:"سامسونگ",Xiaomi:"شیائومی",Google:"گوگل",Anker:"انکر",Sony:"سونی"};
+function P(id,fa,en,brand,cat,price,old,rating,stock,hue,badge,desc,screen,chip,camera,battery){
+  return {id:id,fa:fa,en:en,brand:brand,cat:cat,price:price,old:old||0,rating:rating,stock:stock,
+    hue:hue,badge:badge||"",desc:desc,
+    colors:[{n:"مشکی",c:"#27272a"},{n:"آبی",c:"#2563eb"},{n:"نقره‌ای",c:"#c0c4cc"},{n:"طلایی",c:"#d4a94e"}],
+    storages:cat==="phone"||cat==="tablet"
+      ? [{l:"۱۲۸ گیگ",d:0},{l:"۲۵۶ گیگ",d:Math.round(price*.09)},{l:"۵۱۲ گیگ",d:Math.round(price*.19)}]
+      : [{l:"استاندارد",d:0}],
+    specs:{"نمایشگر":screen,"پردازنده":chip,"دوربین":camera,"باتری":battery,"گارانتی":"۱۸ ماهه معتبر"}};
+}
+var products=[
+ P(1,"آیفون ۱۷ پرو مکس","iPhone 17 Pro Max","Apple","phone",148000000,162000000,4.9,14,222,"پرفروش","پرچم‌دار اپل با بدنه تیتانیومی، دوربین حرفه‌ای و نمایشگر همیشه‌روشن.","۶.۹ اینچ OLED · ۱۲۰ هرتز","Apple A19 Pro","۴۸+۴۸+۴۸ مگاپیکسل","۵۰۰۰ میلی‌آمپر"),
+ P(2,"آیفون ۱۷ پرو","iPhone 17 Pro","Apple","phone",128000000,0,4.9,11,210,"جدید","قدرت پرو در ابعادی جمع‌وجورتر؛ انتخاب عکاس‌ها و فیلم‌سازها.","۶.۳ اینچ OLED · ۱۲۰ هرتز","Apple A19 Pro","۴۸+۴۸+۴۸ مگاپیکسل","۴۲۰۰ میلی‌آمپر"),
+ P(3,"آیفون ۱۷","iPhone 17","Apple","phone",92000000,99000000,4.8,20,265,"","تعادل کامل قیمت و قدرت با نمایشگر ۱۲۰ هرتزی و دوربین دوگانه.","۶.۳ اینچ OLED · ۱۲۰ هرتز","Apple A19","۴۸+۴۸ مگاپیکسل","۳۷۰۰ میلی‌آمپر"),
+ P(4,"آیفون ۱۶ پرو مکس","iPhone 16 Pro Max","Apple","phone",118000000,0,4.8,7,30,"پیشنهاد ویژه","نسل قبلی پرچم‌دار اپل با دکمه کنترل دوربین و زوم اپتیکال ۵ برابری.","۶.۹ اینچ OLED · ۱۲۰ هرتز","Apple A18 Pro","۴۸+۴۸+۱۲ مگاپیکسل","۴۶۸۵ میلی‌آمپر"),
+ P(5,"گلکسی S26 اولترا","Galaxy S26 Ultra","Samsung","phone",132000000,145000000,4.9,12,230,"پرفروش","پادشاه اندروید با قلم S Pen، دوربین ۲۰۰ مگاپیکسلی و هوش مصنوعی گلکسی.","۶.۹ اینچ AMOLED · ۱۲۰ هرتز","Snapdragon 8 Elite","۲۰۰+۵۰+۵۰+۱۰ مگاپیکسل","۵۴۰۰ میلی‌آمپر"),
+ P(6,"گلکسی S26","Galaxy S26","Samsung","phone",84000000,0,4.7,18,205,"جدید","پرچم‌دار جمع‌وجور سامسونگ با نمایشگر درخشان و شارژ سریع.","۶.۳ اینچ AMOLED · ۱۲۰ هرتز","Snapdragon 8 Elite","۵۰+۱۲+۱۰ مگاپیکسل","۴۳۰۰ میلی‌آمپر"),
+ P(7,"گلکسی زد فولد ۷","Galaxy Z Fold 7","Samsung","phone",158000000,0,4.8,5,255,"","گوشی تاشو با نمایشگر بزرگ تبلتی؛ دفتر کار همیشه همراهت.","۸ اینچ تاشو AMOLED","Snapdragon 8 Elite","۲۰۰+۱۲+۱۰ مگاپیکسل","۴۴۰۰ میلی‌آمپر"),
+ P(8,"گلکسی زد فلیپ ۷","Galaxy Z Flip 7","Samsung","phone",78000000,85000000,4.6,9,320,"","تاشوی شیک و کوچک با نمایشگر بیرونی کاربردی و دوربین سلفی عالی.","۶.۹ اینچ تاشو AMOLED","Exynos 2500","۵۰+۱۲ مگاپیکسل","۴۳۰۰ میلی‌آمپر"),
+ P(9,"شیائومی ۱۷ پرو","Xiaomi 17 Pro","Xiaomi","phone",66000000,72000000,4.7,16,190,"پرفروش","پرچم‌دار اقتصادی شیائومی با دوربین لایکا و شارژ ۱۰۰ واتی.","۶.۳ اینچ AMOLED · ۱۲۰ هرتز","Snapdragon 8 Elite","۵۰+۵۰+۵۰ مگاپیکسل","۶۳۰۰ میلی‌آمپر"),
+ P(10,"شیائومی ۱۷ اولترا","Xiaomi 17 Ultra","Xiaomi","phone",89000000,0,4.8,8,160,"","بهترین دوربین موبایل با سنسور یک‌اینچی و زوم اپتیکال پیوسته.","۶.۹ اینچ AMOLED · ۱۲۰ هرتز","Snapdragon 8 Elite","۵۰+۲۰۰+۵۰ مگاپیکسل","۶۰۰۰ میلی‌آمپر"),
+ P(11,"ردمی نوت ۱۴ پرو","Redmi Note 14 Pro","Xiaomi","phone",24500000,27000000,4.5,34,150,"پیشنهاد ویژه","میان‌رده محبوب با دوربین ۲۰۰ مگاپیکسلی و نمایشگر خمیده.","۶.۶۷ اینچ AMOLED · ۱۲۰ هرتز","Dimensity 7300","۲۰۰+۸+۲ مگاپیکسل","۵۵۰۰ میلی‌آمپر"),
+ P(12,"پوکو X7 پرو","POCO X7 Pro","Xiaomi","phone",31000000,0,4.6,22,45,"","قدرت گیمینگ با قیمتی باورنکردنی؛ انتخاب گیمرهای حرفه‌ای.","۶.۶۷ اینچ AMOLED · ۱۲۰ هرتز","Dimensity 8400","۵۰+۸ مگاپیکسل","۶۰۰۰ میلی‌آمپر"),
+ P(13,"پیکسل ۱۰ پرو","Pixel 10 Pro","Google","phone",98000000,0,4.8,10,200,"جدید","هوش مصنوعی گوگل در خالص‌ترین شکل؛ دوربین بی‌رقیب در نور کم.","۶.۳ اینچ OLED · ۱۲۰ هرتز","Google Tensor G5","۵۰+۴۸+۴۸ مگاپیکسل","۴۸۷۰ میلی‌آمپر"),
+ P(14,"پیکسل ۹a","Pixel 9a","Google","phone",42000000,46000000,4.6,15,140,"","دوربین پیکسل با قیمت میان‌رده و هفت سال آپدیت نرم‌افزاری.","۶.۳ اینچ OLED · ۱۲۰ هرتز","Google Tensor G4","۴۸+۱۳ مگاپیکسل","۵۱۰۰ میلی‌آمپر"),
+ P(15,"گلکسی A56","Galaxy A56","Samsung","phone",28500000,0,4.5,28,215,"","میان‌رده خوش‌ساخت سامسونگ با بدنه فلزی و مقاومت در برابر آب.","۶.۷ اینچ AMOLED · ۱۲۰ هرتز","Exynos 1580","۵۰+۱۲+۵ مگاپیکسل","۵۰۰۰ میلی‌آمپر"),
+ P(16,"آیپد پرو M4","iPad Pro M4","Apple","tablet",112000000,0,4.9,6,225,"پرفروش","باریک‌ترین تبلت اپل با نمایشگر اولد دوتایی و تراشه M4.","۱۳ اینچ OLED · ۱۲۰ هرتز","Apple M4","۱۲ مگاپیکسل","۱۰۳۰۰ میلی‌آمپر"),
+ P(17,"گلکسی تب S11","Galaxy Tab S11","Samsung","tablet",64000000,69000000,4.7,9,240,"","تبلت اندرویدی حرفه‌ای با قلم S Pen داخل جعبه.","۱۱ اینچ AMOLED · ۱۲۰ هرتز","Dimensity 9400","۱۳ مگاپیکسل","۸۴۰۰ میلی‌آمپر"),
+ P(18,"شیائومی پد ۷","Xiaomi Pad 7","Xiaomi","tablet",29000000,0,4.6,17,185,"پیشنهاد ویژه","تبلت اقتصادی قدرتمند برای فیلم، بازی و درس.","۱۱.۲ اینچ LCD · ۱۴۴ هرتز","Snapdragon 7+ Gen 3","۱۳ مگاپیکسل","۸۸۵۰ میلی‌آمپر"),
+ P(19,"اپل واچ اولترا ۳","Apple Watch Ultra 3","Apple","watch",52000000,0,4.8,8,25,"جدید","ساعت ماجراجویی اپل با بدنه تیتانیوم و باتری چندروزه.","۱.۹ اینچ OLED همیشه‌روشن","Apple S10","—","۷۲ ساعت شارژدهی"),
+ P(20,"گلکسی واچ ۸","Galaxy Watch 8","Samsung","watch",19500000,22000000,4.6,19,210,"","ردیاب سلامت کامل با تحلیل خواب و مربی هوش مصنوعی.","۱.۴۷ اینچ AMOLED","Exynos W1000","—","۴۰ ساعت شارژدهی"),
+ P(21,"شیائومی واچ S4","Xiaomi Watch S4","Xiaomi","watch",9800000,0,4.4,26,175,"","ساعت هوشمند خوش‌قیمت با نمایشگر درخشان و تماس بلوتوثی.","۱.۴۳ اینچ AMOLED","—","—","۱۵ روز شارژدهی"),
+ P(22,"ایرپادز پرو ۳","AirPods Pro 3","Apple","audio",16500000,18500000,4.8,31,220,"پرفروش","حذف نویز فعال نسل جدید و صدای فضایی خیره‌کننده.","—","Apple H2","—","۳۰ ساعت با کیس"),
+ P(23,"گلکسی بادز ۳ پرو","Galaxy Buds 3 Pro","Samsung","audio",12800000,0,4.6,21,260,"","صدای Hi-Fi و طراحی تیغه‌ای با نورپردازی جذاب.","—","—","—","۳۰ ساعت با کیس"),
+ P(24,"هدفون سونی WH-1000XM6","Sony WH-1000XM6","Sony","audio",24000000,26500000,4.9,13,230,"","بهترین حذف نویز جهان برای سفر و تمرکز.","—","پردازنده QN3","—","۴۰ ساعت شارژدهی"),
+ P(25,"پاوربانک انکر ۲۰۰۰۰","Anker PowerBank 20000","Anker","acc",3400000,3900000,4.7,48,200,"پیشنهاد ویژه","شارژ سریع ۶۵ واتی برای گوشی و لپ‌تاپ، با نمایشگر هوشمند.","نمایشگر دیجیتال","—","—","۲۰۰۰۰ میلی‌آمپر"),
+ P(26,"شارژر سریع انکر ۶۵ وات","Anker Charger 65W GaN","Anker","acc",1850000,0,4.8,57,190,"","شارژر گالیوم نیترید کوچک با سه خروجی هم‌زمان.","—","فناوری GaN II","—","—")
+];
+var orders=[
+ {code:"DNY-841207",customer:"سارا محمدی",items:"آیفون ۱۷ پرو مکس ×۱",total:148000000,status:"done"},
+ {code:"DNY-841198",customer:"امیر رضایی",items:"گلکسی S26 اولترا ×۱",total:132000000,status:"shipped"},
+ {code:"DNY-841185",customer:"مریم کریمی",items:"ایرپادز پرو ۳ ×۲",total:33000000,status:"paid"},
+ {code:"DNY-841172",customer:"رضا احمدی",items:"ردمی نوت ۱۴ پرو ×۱",total:24500000,status:"pending"},
+ {code:"DNY-841160",customer:"زهرا حسینی",items:"شیائومی پد ۷ ×۱",total:29000000,status:"cancel"}
+];
+var STATUS={pending:["در انتظار پرداخت","st-pending"],paid:["پرداخت‌شده","st-paid"],
+  shipped:["ارسال‌شده","st-shipped"],done:["تحویل‌شده","st-done"],cancel:["لغوشده","st-cancel"]};
+var SALES={
+ week:{labels:["شنبه","یکشنبه","دوشنبه","سه‌شنبه","چهارشنبه","پنجشنبه","جمعه"],
+       values:[182,246,214,298,342,415,388]},
+ month:{labels:["هفته ۱","هفته ۲","هفته ۳","هفته ۴"],values:[1485,1720,1610,2045]}
+};
+/* ============ state ============ */
+var cart=new Map(), favs=new Set(), compareSet=new Set(), selection={};
+var filter={q:"",brand:"all",cat:"all",sort:"popular",favOnly:false};
+var couponApplied=false, chartRange="week", editingId=null, pendingDelete=null, lastOrder=null;
+products.forEach(function(p){selection[p.id]={color:0,storage:0};});
+/* ============ helpers ============ */
+function $(s){return document.querySelector(s);}
+function faNum(n){return Number(n).toLocaleString("fa-IR");}
+function money(n){return faNum(Math.round(n))+" تومان";}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){
+  return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+var toastTimer=null;
+function toast(msg){var t=$("#toast");t.textContent=msg;t.classList.add("show");
+  clearTimeout(toastTimer);toastTimer=setTimeout(function(){t.classList.remove("show");},2600);}
+function byId(id){return products.find(function(p){return p.id===id;});}
+function unitPrice(p,sel){return p.price+p.storages[sel.storage].d;}
+function deviceSVG(p,h){
+  var g="g"+p.id+"_"+Math.round(h)+"_"+Math.floor(Math.random()*1e6);
+  var defs='<defs><linearGradient id="'+g+'" x1="0" y1="0" x2="1" y2="1">'+
+    '<stop offset="0" stop-color="hsl('+p.hue+',85%,62%)"/>'+
+    '<stop offset="1" stop-color="hsl('+((p.hue+45)%360)+',90%,45%)"/></linearGradient></defs>';
+  if(p.cat==="watch")return '<svg width="'+(h*.62)+'" height="'+h+'" viewBox="0 0 90 145" aria-hidden="true">'+defs+
+    '<rect x="30" y="2" width="30" height="141" rx="14" fill="#27272a"/>'+
+    '<rect x="8" y="30" width="74" height="86" rx="24" fill="#101012" stroke="rgba(255,255,255,.25)"/>'+
+    '<rect x="15" y="37" width="60" height="72" rx="18" fill="url(#'+g+')"/>'+
+    '<text x="45" y="80" text-anchor="middle" fill="#fff" font-size="17" font-weight="800" font-family="Vazirmatn">10:09</text></svg>';
+  if(p.cat==="audio")return '<svg width="'+h+'" height="'+h+'" viewBox="0 0 140 140" aria-hidden="true">'+defs+
+    '<path d="M28 96V70a42 42 0 0 1 84 0v26" fill="none" stroke="url(#'+g+')" stroke-width="13" stroke-linecap="round"/>'+
+    '<rect x="16" y="88" width="26" height="42" rx="13" fill="#18181b" stroke="rgba(255,255,255,.3)"/>'+
+    '<rect x="98" y="88" width="26" height="42" rx="13" fill="#18181b" stroke="rgba(255,255,255,.3)"/></svg>';
+  if(p.cat==="acc")return '<svg width="'+h+'" height="'+h+'" viewBox="0 0 140 140" aria-hidden="true">'+defs+
+    '<rect x="32" y="22" width="76" height="98" rx="18" fill="#18181b" stroke="rgba(255,255,255,.3)"/>'+
+    '<rect x="42" y="34" width="56" height="74" rx="12" fill="url(#'+g+')" opacity=".9"/>'+
+    '<path d="M74 52 60 78h10l-4 18 16-28H71z" fill="#fff"/></svg>';
+  var w=p.cat==="tablet"?h*.78:h*.5;
+  return '<svg width="'+w+'" height="'+h+'" viewBox="0 0 100 200" aria-hidden="true" style="filter:drop-shadow(0 18px 28px rgba(0,0,0,.55))">'+defs+
+    '<rect x="4" y="3" width="92" height="194" rx="17" fill="#101012" stroke="rgba(255,255,255,.3)"/>'+
+    '<rect x="10" y="10" width="80" height="180" rx="12" fill="url(#'+g+')"/>'+
+    '<rect x="36" y="16" width="28" height="8" rx="4" fill="#09090b"/>'+
+    '<circle cx="72" cy="52" r="26" fill="rgba(255,255,255,.28)"/>'+
+    '<circle cx="26" cy="150" r="34" fill="rgba(2,6,23,.3)"/></svg>';
+}
+/* ============ navigation ============ */
+function showView(name){
+  document.querySelectorAll(".view").forEach(function(v){v.classList.remove("active");});
+  $("#view-"+name).classList.add("active");
+  document.querySelectorAll("nav.tabs button").forEach(function(b){
+    b.classList.toggle("active",b.dataset.view===name);});
+  window.scrollTo({top:0,behavior:"smooth"});
+  if(name==="cart")renderCart();
+  if(name==="admin")renderAdmin();
+}
+document.querySelectorAll("nav.tabs button").forEach(function(b){
+  b.addEventListener("click",function(){showView(b.dataset.view);});});
+document.querySelectorAll("[data-goto]").forEach(function(b){
+  b.addEventListener("click",function(){showView(b.dataset.goto);});});
+$("#logoBtn").addEventListener("click",function(e){e.preventDefault();showView("store");});
+$("#heroShopBtn").addEventListener("click",function(){
+  $("#shopSection").scrollIntoView({behavior:"smooth"});});
+$("#heroAdminBtn").addEventListener("click",function(){showView("admin");});
+/* ============ store ============ */
+function renderBrandChips(){
+  var brands=["all"].concat(Array.from(new Set(products.map(function(p){return p.brand;}))));
+  $("#brandChips").innerHTML=brands.map(function(b){
+    return '<button data-brand="'+b+'" class="'+(filter.brand===b?"active":"")+'">'+
+      (b==="all"?"همه برندها":(BRAND_FA[b]||b))+"</button>";}).join("");
+  document.querySelectorAll("#brandChips button").forEach(function(btn){
+    btn.addEventListener("click",function(){filter.brand=btn.dataset.brand;renderBrandChips();renderProducts();});});
+}
+function filteredProducts(){
+  var q=filter.q.trim().toLowerCase();
+  var list=products.filter(function(p){
+    if(filter.brand!=="all"&&p.brand!==filter.brand)return false;
+    if(filter.cat!=="all"&&p.cat!==filter.cat)return false;
+    if(filter.favOnly&&!favs.has(p.id))return false;
+    if(q&&!(p.fa+" "+p.en+" "+p.brand+" "+(BRAND_FA[p.brand]||"")).toLowerCase().includes(q))return false;
+    return true;});
+  if(filter.sort==="price-asc")list.sort(function(a,b){return a.price-b.price;});
+  else if(filter.sort==="price-desc")list.sort(function(a,b){return b.price-a.price;});
+  else if(filter.sort==="newest")list.sort(function(a,b){return b.id-a.id;});
+  else list.sort(function(a,b){return b.rating-a.rating;});
+  return list;
+}
+function stockLabel(p){
+  if(p.stock===0)return '<span class="stock-out">ناموجود</span>';
+  if(p.stock<=6)return '<span class="stock-low">فقط '+faNum(p.stock)+" عدد مانده</span>";
+  return '<span class="stock-ok">موجود در انبار</span>';
+}
+function cardHTML(p){
+  var sel=selection[p.id]||{color:0,storage:0};
+  var off=p.old?Math.round((1-p.price/p.old)*100):0;
+  var dots=p.colors.map(function(c,i){
+    return '<button class="dot'+(sel.color===i?" active":"")+'" data-act="color" data-id="'+p.id+'" data-i="'+i+
+      '" style="background:'+c.c+'" title="'+c.n+'" aria-label="رنگ '+c.n+'"></button>';}).join("");
+  var stor=p.storages.length>1?'<div><div class="opt-label">ظرفیت حافظه</div><div class="storage-row">'+
+    p.storages.map(function(s,i){
+      return '<button data-act="storage" data-id="'+p.id+'" data-i="'+i+'" class="'+(sel.storage===i?"active":"")+'">'+s.l+"</button>";
+    }).join("")+"</div></div>":"";
+  return '<article class="card glass">'+
+    '<div class="card-visual">'+(p.badge?'<span class="badge">'+p.badge+"</span>":"")+
+      (off?'<span class="off-badge">'+faNum(off)+"٪ تخفیف</span>":"")+deviceSVG(p,158)+"</div>"+
+    "<h3>"+esc(p.fa)+'</h3><div class="en">'+esc(p.en)+"</div>"+
+    '<div class="meta-row"><span class="rate">★ '+faNum(p.rating)+"</span><span>"+(BRAND_FA[p.brand]||p.brand)+
+      "</span><span>"+CATS[p.cat]+"</span>"+stockLabel(p)+"</div>"+
+    '<div><div class="opt-label">رنگ: '+p.colors[sel.color].n+'</div><div class="dots">'+dots+"</div></div>"+stor+
+    '<div class="price-row"><div class="old-price">'+(p.old?money(p.old+p.storages[sel.storage].d):"")+"</div>"+
+      '<div class="price">'+faNum(unitPrice(p,sel))+' <small>تومان</small></div></div>'+
+    '<div class="card-actions">'+
+      '<button class="btn btn-primary" data-act="add" data-id="'+p.id+'" '+(p.stock===0?"disabled style='opacity:.45'":"")+">افزودن به سبد</button>"+
+      '<button class="icon-btn'+(favs.has(p.id)?" on":"")+'" data-act="fav" data-id="'+p.id+'" aria-label="علاقه‌مندی" title="علاقه‌مندی">'+
+        '<svg width="20" height="20" viewBox="0 0 24 24" fill="'+(favs.has(p.id)?"currentColor":"none")+'" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20.5C7 16.5 3.5 13.3 3.5 9.6A4.6 4.6 0 0 1 12 6.7a4.6 4.6 0 0 1 8.5 2.9c0 3.7-3.5 6.9-8.5 10.9z"/></svg></button>'+
+      '<button class="icon-btn'+(compareSet.has(p.id)?" cmp-on":"")+'" data-act="compare" data-id="'+p.id+'" aria-label="مقایسه" title="افزودن به مقایسه">'+
+        '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 20V10M12 20V4M17 20v-7"/></svg></button>'+
+      '<button class="icon-btn" data-act="detail" data-id="'+p.id+'" aria-label="جزئیات" title="مشاهده جزئیات">'+
+        '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg></button>'+
+    "</div></article>";
+}
+function renderProducts(){
+  var list=filteredProducts();
+  $("#productGrid").innerHTML=list.map(cardHTML).join("");
+  $("#emptyState").hidden=list.length>0;
+  $("#resultNote").textContent=faNum(list.length)+" محصول نمایش داده می‌شود";
+  $("#statProducts").textContent=faNum(products.length)+"+";
+}
+$("#searchInput").addEventListener("input",function(e){filter.q=e.target.value;renderProducts();});
+$("#catSelect").addEventListener("change",function(e){filter.cat=e.target.value;renderProducts();});
+$("#sortSelect").addEventListener("change",function(e){filter.sort=e.target.value;renderProducts();});
+$("#favToggle").addEventListener("click",function(){
+  filter.favOnly=!filter.favOnly;
+  this.style.borderColor=filter.favOnly?"rgba(251,113,133,.6)":"";
+  this.style.color=filter.favOnly?"#fb7185":"";
+  renderProducts();});
+$("#resetFilters").addEventListener("click",function(){
+  filter={q:"",brand:"all",cat:"all",sort:"popular",favOnly:false};
+  $("#searchInput").value="";$("#catSelect").value="all";$("#sortSelect").value="popular";
+  renderBrandChips();renderProducts();});
+/* card actions (delegated, also used in modal) */
+document.addEventListener("click",function(e){
+  var btn=e.target.closest("[data-act]");if(!btn)return;
+  var id=+btn.dataset.id,p=byId(id);if(!p)return;
+  if(!selection[id])selection[id]={color:0,storage:0};
+  var act=btn.dataset.act;
+  if(act==="color"){selection[id].color=+btn.dataset.i;refreshProductUI(id);}
+  else if(act==="storage"){selection[id].storage=+btn.dataset.i;refreshProductUI(id);}
+  else if(act==="add"){addToCart(id);}
+  else if(act==="fav"){
+    if(favs.has(id)){favs.delete(id);toast("از علاقه‌مندی‌ها حذف شد");}
+    else{favs.add(id);toast("به علاقه‌مندی‌ها اضافه شد ♥");}
+    renderProducts();}
+  else if(act==="compare"){
+    if(compareSet.has(id))compareSet.delete(id);
+    else if(compareSet.size>=3){toast("حداکثر ۳ محصول قابل مقایسه است");return;}
+    else compareSet.add(id);
+    renderProducts();updateCompareBar();}
+  else if(act==="detail"){openDetail(id);}
+});
+function refreshProductUI(id){
+  renderProducts();
+  if($("#overlay").classList.contains("open")&&$("#modalBox").dataset.productId==id)openDetail(id,true);
+}
+function updateCompareBar(){
+  var bar=$("#compareBar");
+  bar.classList.toggle("show",compareSet.size>0);
+  $("#compareText").textContent=faNum(compareSet.size)+" محصول برای مقایسه انتخاب شده";
+}
+$("#compareClear").addEventListener("click",function(){compareSet.clear();renderProducts();updateCompareBar();});
+$("#compareOpen").addEventListener("click",function(){
+  if(compareSet.size<2){toast("برای مقایسه حداقل ۲ محصول انتخاب کن");return;}
+  var cols=Array.from(compareSet).map(byId).filter(Boolean);
+  var rows=["نمایشگر","پردازنده","دوربین","باتری","گارانتی"];
+  $("#modalBox").dataset.productId="";
+  $("#modalBox").innerHTML='<button class="close" data-close aria-label="بستن">✕</button>'+
+    '<h3 style="margin:0 0 20px;font-size:22px">مقایسه محصولات</h3>'+
+    '<div class="cmp-grid" style="grid-template-columns:repeat('+cols.length+',1fr)">'+
+    cols.map(function(p){
+      return '<div class="cmp-col"><div class="visual">'+deviceSVG(p,128)+"</div><b>"+esc(p.fa)+"</b>"+
+        '<div style="color:var(--muted);font-size:13px;margin:6px 0 12px">★ '+faNum(p.rating)+" · "+(BRAND_FA[p.brand]||p.brand)+"</div>"+
+        "<table>"+rows.map(function(r){return "<tr><td>"+r+"</td><td>"+esc(p.specs[r]||"—")+"</td></tr>";}).join("")+
+        '<tr><td>قیمت</td><td style="color:#93c5fd">'+money(p.price)+"</td></tr></table>"+
+        '<button class="btn btn-primary" data-act="add" data-id="'+p.id+'" style="width:100%;margin-top:14px">افزودن به سبد</button></div>';
+    }).join("")+"</div>";
+  $("#overlay").classList.add("open");
+});
+/* ============ detail modal ============ */
+function openDetail(id,keep){
+  var p=byId(id);if(!p)return;
+  var sel=selection[id];
+  var dots=p.colors.map(function(c,i){
+    return '<button class="dot'+(sel.color===i?" active":"")+'" data-act="color" data-id="'+p.id+'" data-i="'+i+
+      '" style="background:'+c.c+'" title="'+c.n+'" aria-label="رنگ '+c.n+'"></button>';}).join("");
+  var stor=p.storages.length>1?'<div style="margin-top:14px"><div class="opt-label">ظرفیت حافظه</div><div class="storage-row">'+
+    p.storages.map(function(s,i){
+      return '<button data-act="storage" data-id="'+p.id+'" data-i="'+i+'" class="'+(sel.storage===i?"active":"")+'">'+s.l+"</button>";
+    }).join("")+"</div></div>":"";
+  $("#modalBox").dataset.productId=id;
+  $("#modalBox").innerHTML='<button class="close" data-close aria-label="بستن">✕</button>'+
+    '<div class="detail-grid"><div class="detail-visual">'+deviceSVG(p,300)+"</div><div>"+
+    '<span class="chip">'+CATS[p.cat]+" · "+(BRAND_FA[p.brand]||p.brand)+"</span>"+
+    '<h3 style="font-size:26px;margin:14px 0 4px">'+esc(p.fa)+"</h3>"+
+    '<div class="en" style="color:var(--faint);direction:ltr;text-align:right">'+esc(p.en)+"</div>"+
+    '<div class="meta-row" style="margin-top:10px"><span class="rate">★ '+faNum(p.rating)+"</span>"+stockLabel(p)+"</div>"+
+    '<p style="color:var(--muted);line-height:2">'+esc(p.desc)+"</p>"+
+    '<div class="opt-label">رنگ: '+p.colors[sel.color].n+'</div><div class="dots">'+dots+"</div>"+stor+
+    '<div class="spec-list">'+Object.keys(p.specs).map(function(k){
+      return "<div><span>"+k+"</span><b>"+esc(p.specs[k])+"</b></div>";}).join("")+"</div>"+
+    '<div class="price" style="margin-bottom:16px">'+faNum(unitPrice(p,sel))+' <small>تومان</small></div>'+
+    '<div style="display:flex;gap:10px;flex-wrap:wrap">'+
+      '<button class="btn btn-primary" data-act="add" data-id="'+p.id+'" style="flex:1" '+(p.stock===0?"disabled style='flex:1;opacity:.45'":"")+">افزودن به سبد خرید</button>"+
+      '<button class="btn btn-ghost" data-act="fav" data-id="'+p.id+'">'+(favs.has(p.id)?"♥ در علاقه‌مندی‌ها":"♡ علاقه‌مندی")+"</button>"+
+    "</div></div></div>";
+  $("#overlay").classList.add("open");
+}
+$("#overlay").addEventListener("click",function(e){
+  if(e.target===this||e.target.closest("[data-close]"))this.classList.remove("open");});
+document.addEventListener("keydown",function(e){
+  if(e.key==="Escape")$("#overlay").classList.remove("open");});
+/* ============ cart ============ */
+function cartKey(id){var s=selection[id];return id+"|"+s.color+"|"+s.storage;}
+function addToCart(id){
+  var p=byId(id);if(!p||p.stock===0)return;
+  var key=cartKey(id),sel=selection[id];
+  var item=cart.get(key);
+  if(item){if(item.qty>=p.stock){toast("موجودی این محصول کافی نیست");return;}item.qty++;}
+  else cart.set(key,{id:id,color:sel.color,storage:sel.storage,qty:1});
+  updateCartBadge();
+  toast("«"+p.fa+"» به سبد خرید اضافه شد");
+}
+function updateCartBadge(){
+  var n=0;cart.forEach(function(i){n+=i.qty;});
+  $("#cartCount").textContent=faNum(n);
+}
+function cartTotals(){
+  var sub=0;cart.forEach(function(i){var p=byId(i.id);if(p)sub+=(p.price+p.storages[i.storage].d)*i.qty;});
+  var disc=couponApplied?Math.round(sub*.10):0;
+  var ship=sub===0?0:(sub-disc>=50000000?0:180000);
+  return {sub:sub,disc:disc,ship:ship,total:sub-disc+ship};
+}
+function renderCart(){
+  var box=$("#cartContent");
+  if(lastOrder){
+    box.innerHTML='<div class="success glass"><div class="tick">'+
+      '<svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></div>'+
+      "<h3>سفارشت با موفقیت ثبت شد</h3>"+
+      '<p style="color:var(--muted)">'+esc(lastOrder.customer)+" عزیز، کد پیگیری سفارشت:</p>"+
+      '<div class="order-code">'+lastOrder.code+"</div>"+
+      '<p style="color:var(--muted)">مبلغ سفارش: <b style="color:var(--text)">'+money(lastOrder.total)+"</b></p>"+
+      '<div class="demo-note" style="max-width:520px;margin:18px auto 0;text-align:right">پرداخت این سفارش آزمایشی و نمایشی بود و مبلغی از حسابت کم نشده است. وضعیت سفارش را در پنل مدیریت می‌توانی ببینی.</div>'+
+      '<div style="display:flex;gap:10px;justify-content:center;margin-top:24px;flex-wrap:wrap">'+
+      '<button class="btn btn-primary" id="backShop">ادامه خرید</button>'+
+      '<button class="btn btn-ghost" id="goAdmin">مشاهده در پنل مدیریت</button></div></div>';
+    $("#backShop").addEventListener("click",function(){lastOrder=null;showView("store");});
+    $("#goAdmin").addEventListener("click",function(){lastOrder=null;showView("admin");});
+    return;
+  }
+  if(cart.size===0){
+    box.innerHTML='<div class="empty glass"><b>سبد خریدت خالی است</b>هنوز محصولی انتخاب نکرده‌ای.'+
+      '<div style="margin-top:18px"><button class="btn btn-primary" id="emptyShop">رفتن به فروشگاه</button></div></div>';
+    $("#emptyShop").addEventListener("click",function(){showView("store");});
+    return;
+  }
+  var items="";
+  cart.forEach(function(i,key){
+    var p=byId(i.id);if(!p)return;
+    var unit=p.price+p.storages[i.storage].d;
+    items+='<div class="cart-item glass"><div class="cart-thumb">'+deviceSVG(p,66)+"</div><div>"+
+      "<h3>"+esc(p.fa)+'</h3><div class="sub">رنگ '+p.colors[i.color].n+" · "+p.storages[i.storage].l+
+      " · "+money(unit)+"</div>"+
+      '<div class="qty"><button data-cart="inc" data-key="'+key+'" aria-label="افزایش">+</button><b>'+faNum(i.qty)+
+      '</b><button data-cart="dec" data-key="'+key+'" aria-label="کاهش">−</button></div> '+
+      '<button class="remove-btn" data-cart="remove" data-key="'+key+'">حذف از سبد</button></div>'+
+      '<div class="line-price">'+money(unit*i.qty)+"</div></div>";
+  });
+  var t=cartTotals();
+  box.innerHTML='<div class="cart-layout"><div>'+items+"</div>"+
+    '<aside class="summary glass"><h3>خلاصه سفارش</h3>'+
+    '<div class="sum-row"><span>جمع محصولات</span><span>'+money(t.sub)+"</span></div>"+
+    (t.disc?'<div class="sum-row"><span>تخفیف کد DANIYAL10</span><span class="disc">− '+money(t.disc)+"</span></div>":"")+
+    '<div class="sum-row"><span>هزینه ارسال</span>'+(t.ship===0?'<span class="free">رایگان</span>':"<span>"+money(t.ship)+"</span>")+"</div>"+
+    '<div class="coupon"><input id="couponInput" placeholder="کد تخفیف" value="'+(couponApplied?"DANIYAL10":"")+'" aria-label="کد تخفیف">'+
+    '<button class="btn btn-ghost" id="couponBtn">اعمال</button></div>'+
+    '<div class="hint">کد تخفیف نمونه‌کار: <b style="color:#93c5fd">DANIYAL10</b> — ارسال برای سفارش‌های بالای ۵۰ میلیون تومان رایگان است.</div>'+
+    '<div class="sum-row total"><span>مبلغ قابل پرداخت</span><span>'+money(t.total)+"</span></div>"+
+    '<form class="checkout-form" id="checkoutForm">'+
+      '<label>نام و نام خانوادگی<input class="inp" id="coName" required placeholder="مثلاً سارا محمدی"></label>'+
+      '<label>شماره موبایل<input class="inp" id="coPhone" required inputmode="tel" placeholder="09xxxxxxxxx" pattern="09[0-9]{9}"></label>'+
+      '<label>آدرس ارسال<textarea class="inp" id="coAddr" required rows="2" placeholder="شهر، خیابان، پلاک…"></textarea></label>'+
+      '<button type="submit" class="btn btn-primary" style="width:100%">ثبت سفارش و پرداخت آزمایشی</button>'+
+    "</form>"+
+    '<div class="demo-note">پرداخت در این نسخه آزمایشی و نمایشی است؛ هیچ مبلغ واقعی دریافت نمی‌شود.</div>'+
+    "</aside></div>";
+  box.querySelectorAll("[data-cart]").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var item=cart.get(btn.dataset.key);if(!item)return;
+      var p=byId(item.id);
+      if(btn.dataset.cart==="inc"){if(item.qty<p.stock)item.qty++;else toast("موجودی کافی نیست");}
+      else if(btn.dataset.cart==="dec"){item.qty--;if(item.qty<=0)cart.delete(btn.dataset.key);}
+      else cart.delete(btn.dataset.key);
+      updateCartBadge();renderCart();});});
+  $("#couponBtn").addEventListener("click",function(){
+    var code=$("#couponInput").value.trim().toUpperCase();
+    if(code==="DANIYAL10"){couponApplied=true;toast("کد تخفیف ۱۰٪ اعمال شد");renderCart();}
+    else{couponApplied=false;toast("کد تخفیف معتبر نیست");renderCart();}});
+  $("#checkoutForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    var name=$("#coName").value.trim(),phone=$("#coPhone").value.trim(),addr=$("#coAddr").value.trim();
+    if(!name||!/^09[0-9]{9}$/.test(phone)||!addr){toast("اطلاعات فرم را کامل و درست وارد کن");return;}
+    var t2=cartTotals();
+    var summary=[];cart.forEach(function(i){var p=byId(i.id);if(p)summary.push(p.fa+" ×"+faNum(i.qty));});
+    var order={code:"DNY-"+Math.floor(100000+Math.random()*900000),customer:name,
+      items:summary.join("، "),total:t2.total,status:"paid"};
+    orders.unshift(order);
+    cart.clear();couponApplied=false;updateCartBadge();
+    lastOrder=order;renderCart();
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+}
+/* ============ admin ============ */
+function renderAdmin(){
+  var revenue=orders.filter(function(o){return o.status!=="cancel";})
+    .reduce(function(s,o){return s+o.total;},0)+2840000000;
+  var outStock=products.filter(function(p){return p.stock===0;}).length;
+  $("#kpiRow").innerHTML=
+    kpi("فروش کل (نمایشی)",money(revenue),'<span class="up">▲ ۱۲٪</span> نسبت به ماه قبل')+
+    kpi("تعداد سفارش‌ها",faNum(orders.length+1284),faNum(orders.filter(function(o){return o.status==="pending";}).length)+" سفارش در انتظار پرداخت")+
+    kpi("محصولات فعال",faNum(products.length),faNum(outStock)+" محصول ناموجود")+
+    kpi("کاربران ثبت‌نامی",faNum(8432),'<span class="up">▲ ۳۲۰</span> کاربر جدید این هفته');
+  renderChart();renderTop();renderAdminProducts();renderAdminOrders();
+}
+function kpi(label,value,sub){
+  return '<div class="kpi glass"><span>'+label+"</span><b>"+value+"</b><small>"+sub+"</small></div>";
+}
+function renderChart(){
+  var d=SALES[chartRange],max=Math.max.apply(null,d.values);
+  var W=640,H=270,pad=34,bw=(W-pad*2)/d.values.length;
+  var bars=d.values.map(function(v,i){
+    var bh=(H-70)*(v/max),x=pad+i*bw+bw*.22,y=H-38-bh;
+    return '<rect x="'+x+'" y="'+y+'" width="'+(bw*.56)+'" height="'+bh+'" rx="9" fill="url(#chartGrad)"/>'+
+      '<text x="'+(x+bw*.28)+'" y="'+(y-9)+'" text-anchor="middle" font-weight="700" fill="#93c5fd">'+faNum(v)+"</text>"+
+      '<text x="'+(x+bw*.28)+'" y="'+(H-14)+'" text-anchor="middle">'+d.labels[i]+"</text>";
+  }).join("");
+  $("#chartBox").innerHTML='<svg class="chart" viewBox="0 0 '+W+" "+H+'" role="img" aria-label="نمودار فروش">'+
+    '<defs><linearGradient id="chartGrad" x1="0" y1="1" x2="0" y2="0">'+
+    '<stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>'+
+    '<line x1="'+pad+'" y1="'+(H-38)+'" x2="'+(W-pad)+'" y2="'+(H-38)+'" stroke="rgba(255,255,255,.15)"/>'+bars+"</svg>"+
+    '<div class="hint">مقادیر به میلیون تومان — داده نمایشی</div>';
+}
+$("#chartSeg").addEventListener("click",function(e){
+  var btn=e.target.closest("[data-range]");if(!btn)return;
+  chartRange=btn.dataset.range;
+  document.querySelectorAll("#chartSeg button").forEach(function(b){
+    b.classList.toggle("active",b===btn);});
+  renderChart();
+});
+function renderTop(){
+  var top=products.slice().sort(function(a,b){return b.rating*b.stock-a.rating*a.stock;}).slice(0,5);
+  var max=top.length?top[0].rating*top[0].stock:1;
+  $("#topList").innerHTML=top.map(function(p){
+    var score=p.rating*p.stock;
+    return '<div class="top-row"><b>'+esc(p.fa)+"</b><span>"+faNum(Math.round(score*3))+" فروش</span>"+
+      '<div class="bar-track"><div class="bar-fill" style="width:'+Math.round(score/max*100)+'%"></div></div></div>';
+  }).join("");
+}
+function renderAdminProducts(){
+  $("#adminProdNote").textContent=faNum(products.length)+" محصول";
+  $("#adminProducts").innerHTML=products.map(function(p){
+    return '<div class="trow prod"><div class="thumb">'+deviceSVG(p,40)+"</div>"+
+      "<div><b>"+esc(p.fa)+"</b><small>"+(BRAND_FA[p.brand]||p.brand)+" · "+CATS[p.cat]+"</small></div>"+
+      '<div class="hide-m"><span class="num">'+money(p.price)+"</span></div>"+
+      '<div class="hide-m">'+stockLabel(p)+"</div>"+
+      '<div class="row-actions">'+
+        '<button class="mini-btn" data-admin="edit" data-id="'+p.id+'">ویرایش</button>'+
+        '<button class="mini-btn danger'+(pendingDelete===p.id?" confirm":"")+'" data-admin="del" data-id="'+p.id+'">'+
+          (pendingDelete===p.id?"مطمئنی؟ حذف":"حذف")+"</button>"+
+      "</div></div>";
+  }).join("")||'<div class="empty">محصولی وجود ندارد.</div>';
+}
+function renderAdminOrders(){
+  $("#adminOrders").innerHTML=orders.map(function(o,i){
+    var st=STATUS[o.status];
+    return '<div class="trow ord"><div><b style="direction:ltr;text-align:right">'+o.code+"</b><small>"+esc(o.customer)+"</small></div>"+
+      '<div class="hide-m"><small>'+esc(o.items)+"</small></div>"+
+      '<div class="hide-m"><span class="num">'+money(o.total)+"</span></div>"+
+      '<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="status '+st[1]+'">'+st[0]+"</span>"+
+      '<select class="status-sel" data-order="'+i+'" aria-label="تغییر وضعیت سفارش">'+
+      Object.keys(STATUS).map(function(k){
+        return '<option value="'+k+'"'+(o.status===k?" selected":"")+">"+STATUS[k][0]+"</option>";}).join("")+
+      "</select></div></div>";
+  }).join("");
+  document.querySelectorAll("[data-order]").forEach(function(sel){
+    sel.addEventListener("change",function(){
+      orders[+sel.dataset.order].status=sel.value;
+      toast("وضعیت سفارش به «"+STATUS[sel.value][0]+"» تغییر کرد");
+      renderAdmin();});});
+}
+document.addEventListener("click",function(e){
+  var btn=e.target.closest("[data-admin]");if(!btn)return;
+  var id=+btn.dataset.id,p=byId(id);if(!p)return;
+  if(btn.dataset.admin==="edit"){
+    editingId=id;
+    $("#formTitle").textContent="ویرایش: "+p.fa;
+    $("#formSubmit").textContent="ذخیره تغییرات";
+    $("#formCancel").hidden=false;
+    $("#fName").value=p.fa;$("#fBrand").value=p.brand;$("#fCat").value=p.cat;
+    $("#fPrice").value=p.price;$("#fStock").value=p.stock;$("#fDesc").value=p.desc;
+    $("#productForm").scrollIntoView({behavior:"smooth",block:"center"});
+  }else if(btn.dataset.admin==="del"){
+    if(pendingDelete===id){
+      products=products.filter(function(x){return x.id!==id;});
+      favs.delete(id);compareSet.delete(id);
+      cart.forEach(function(v,k){if(v.id===id)cart.delete(k);});
+      if(editingId===id)resetForm();
+      pendingDelete=null;updateCartBadge();updateCompareBar();
+      renderBrandChips();renderProducts();renderAdmin();
+      toast("محصول حذف شد");
+    }else{
+      pendingDelete=id;renderAdminProducts();
+      setTimeout(function(){if(pendingDelete===id){pendingDelete=null;renderAdminProducts();}},3500);
+    }
+  }
+});
+function resetForm(){
+  editingId=null;$("#productForm").reset();
+  $("#formTitle").textContent="افزودن محصول جدید";
+  $("#formSubmit").textContent="افزودن محصول";
+  $("#formCancel").hidden=true;
+}
+$("#formCancel").addEventListener("click",resetForm);
+$("#productForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var name=$("#fName").value.trim(),price=+$("#fPrice").value,stock=+$("#fStock").value;
+  if(!name||!(price>0)||!(stock>=0)){toast("نام، قیمت و موجودی را درست وارد کن");return;}
+  if(editingId){
+    var p=byId(editingId);
+    p.fa=name;p.brand=$("#fBrand").value;p.cat=$("#fCat").value;
+    p.price=price;p.stock=stock;p.desc=$("#fDesc").value.trim()||p.desc;
+    toast("تغییرات «"+name+"» ذخیره شد");
+  }else{
+    var id=products.reduce(function(m,x){return Math.max(m,x.id);},0)+1;
+    var np=P(id,name,name,$("#fBrand").value,$("#fCat").value,price,0,4.5,stock,
+      Math.floor(Math.random()*360),"جدید",$("#fDesc").value.trim()||"محصول جدید فروشگاه دانیال.",
+      "—","—","—","—");
+    products.unshift(np);selection[id]={color:0,storage:0};
+    toast("محصول «"+name+"» به فروشگاه اضافه شد");
+  }
+  resetForm();renderBrandChips();renderProducts();renderAdmin();
+});
+/* ============ init ============ */
+renderBrandChips();renderProducts();updateCartBadge();updateCompareBar();
+</script>
+</body>
+</html>
